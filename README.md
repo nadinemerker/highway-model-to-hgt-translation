@@ -3,7 +3,9 @@
 This script generates an Hybrid Games with Triggers (HGT) [1] instance of Abstract Highway Traffic Model [2] for a specified number of lanes and cars. The output is intended to be used as input for the HGT model checker [3].
 
 [1]  Qais Hamarneh and Maike Schwammberger: Trigger-Based Discretization of Hybrid Games for Autonomous Cyber-Physical Systems. (2025)
+
 [2] Martin Hilscher et al: An Abstract Model for Proving Safety of Multi-lane Traffic Manoeuvres. (2011)
+
 [3] Qais Hamarneh and Maike Schwammberger: HyTrig: A Model Checker for Bounded Hybrid Games. (2026) 
 
 ### How to use
@@ -16,9 +18,11 @@ that can be used as input for the HGT model checker published on gitlab under:
 The script should be saved in the /examples/scripts directory.
 
 For using default values, run:
+
     py ./examples/scripts/highway_model_translation.py
 
 For setting custom values in a dialog run:
+
     py ./examples/scripts/highway_model_translation.py -no-default
 
 The script generates a HGT instance of the Abstract Highway Traffic Model and 
